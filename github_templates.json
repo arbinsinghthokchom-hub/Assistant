@@ -1,5 +1,5 @@
 {
-  "version": 117,
+  "version": 119,
   "templates": [
     "1x.png",
     "old_man.png",
@@ -305,6 +305,7 @@
     "x_bow.png",
     "yeti.png",
     "you_need_more.png",
+    "raid_attack.png",
     "plus.png",
     "yourvillageisunderattack.png"
   ]
