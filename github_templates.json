@@ -1,5 +1,5 @@
 {
-  "version": 115,
+  "version": 116,
   "templates": [
     "1x.png",
     "old_man.png",
@@ -201,7 +201,7 @@
     "raid_edit_hog_riders.png",
     "raid_edit_jump.png",
     "raid_edit_lightning.png",
-    "raid_edit_miner.png",
+    "raid_edit_minner.png",
     "raid_edit_super_barbarian.png",
     "raid_edit_super_dragon.png",
     "raid_info.png",
