@@ -1,5 +1,5 @@
 {
-  "version": 121,
+  "version": 122,
   "templates": [
     "1x.png",
     "old_man.png",
@@ -306,6 +306,9 @@
     "yeti.png",
     "you_need_more.png",
     "raid_attack.png",
+    "clan_castle_slice.png",
+    "clan_castle_slice_pic.png",
+    "home_edit_barbarian.png",
     "raid_final_attack.png",
     "plus.png",
     "return_home_searching_opponent.png",
