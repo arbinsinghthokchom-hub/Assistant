@@ -1,5 +1,5 @@
 {
-  "version": 132,
+  "version": 133,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -328,6 +328,9 @@
     "attack_logo.png",
     "upgrade_logo.png",
     "night_village_logo.png",
+    "reload_chinese.png",
+    "try_again_chinese.png",
+    "never_chinese_png",
     "yeti.png",
     "you_need_more.png",
     "yourvillageisunderattack.png"
