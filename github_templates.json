@@ -1,5 +1,5 @@
 {
-  "version": 130,
+  "version": 131,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -7,6 +7,7 @@
     "500.png",
     "age_filling.png",
     "air_bomb.png",
+    "continue_chinese.png",
     "air_defense.png",
     "builder_logo.png",
     "chest_v2.png",
