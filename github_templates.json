@@ -1,5 +1,5 @@
 {
-  "version": 125,
+  "version": 126,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -320,6 +320,7 @@
     "workshop.png",
     "x_bow.png",
     "raid_attack_logo.png",
+    "night_village_logo.png",
     "yeti.png",
     "you_need_more.png",
     "yourvillageisunderattack.png"
