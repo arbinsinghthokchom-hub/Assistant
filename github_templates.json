@@ -1,5 +1,5 @@
 {
-  "version": 123,
+  "version": 124,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -15,6 +15,8 @@
     "archer_tower.png",
     "army_camp.png",
     "attack_barbarian.png",
+    "attack_return_home_chinese.png",
+    "attack_return_home_english.png",
     "attack_wizard.png",
     "baby_dragon.png",
     "baby_dragon_logo.webp",
@@ -236,6 +238,7 @@
     "refresh_available.png",
     "refresh_not_available.png",
     "reinforcement_arrow.png",
+    "reinforcement_barbarian.png",
     "reload.png",
     "request_screen.png",
     "research_potion.png",
