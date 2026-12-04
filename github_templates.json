@@ -1,5 +1,5 @@
 {
-  "version": 133,
+  "version": 135,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -333,6 +333,7 @@
     "never_chinese_png",
     "yeti.png",
     "you_need_more.png",
+    "upgrade_builder.png",
     "yourvillageisunderattack.png"
   ]
 }
