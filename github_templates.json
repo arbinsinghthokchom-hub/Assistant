@@ -1,5 +1,5 @@
 {
-  "version": 135,
+  "version": 136,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -243,6 +243,7 @@
     "refresh_not_available.png",
     "reinforcement_arrow.png",
     "reinforcement_barbarian.png",
+    "return_home_after_being_attacked.png",
     "reload.png",
     "request_screen.png",
     "research_potion.png",
