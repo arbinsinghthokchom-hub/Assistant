@@ -1,10 +1,13 @@
 {
-  "version": 138,
+  "version": 139,
   "templates": [
     "1x.png",
     "2nd_entry.png",
     "300.png",
     "continue_chinese.png",
+    "cc_siege.png",
+    "cc_spell.png",
+    "cc_troop.png",
     "h_attack_barbarian.png",
     "h_attack-barbarian_small.png",
     "500.png",
