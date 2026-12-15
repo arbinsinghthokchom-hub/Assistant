@@ -1,8 +1,12 @@
 {
-  "version": 146,
+  "version": 147,
   "templates": [
     "1x.png",
     "2nd_entry.png",
+    "chest_1.png",
+    "chest_2.png",
+    "chest_3.png",
+    "chest_4.png",
     "300.png",
     "continue_chinese.png",
     "raid_map_v2.png",
