@@ -1,5 +1,5 @@
 {
-  "version": 147,
+  "version": 148,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -8,6 +8,8 @@
     "chest_3.png",
     "chest_4.png",
     "300.png",
+    "end_chinese.png",
+    "surrender_chinese.png",
     "continue_chinese.png",
     "raid_map_v2.png",
     "name_change_okay_chinese.png",
