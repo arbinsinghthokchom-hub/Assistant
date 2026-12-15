@@ -1,10 +1,12 @@
 {
-  "version": 148,
+  "version": 149,
   "templates": [
     "1x.png",
     "2nd_entry.png",
     "chest_1.png",
     "chest_2.png",
+    "ban_chinese.png",
+    "ban_english.png",
     "chest_3.png",
     "chest_4.png",
     "300.png",
