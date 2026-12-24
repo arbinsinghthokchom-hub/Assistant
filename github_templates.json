@@ -1,5 +1,5 @@
 {
-  "version": 151,
+  "version": 152,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -14,6 +14,7 @@
     "300.png",
     "end_chinese.png",
     "surrender_chinese.png",
+    "push_up.png",
     "continue_chinese.png",
     "raid_map_v2.png",
     "name_change_okay_chinese.png",
