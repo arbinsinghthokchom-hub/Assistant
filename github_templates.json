@@ -1,5 +1,5 @@
 {
-  "version": 160,
+  "version": 161,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -172,6 +172,7 @@
     "home_attack_logo.png",
     "home_edit_army.png",
     "home_edit_barbarian.png",
+    "home_loot_cart_collect.png",
     "ice_block.png",
     "ice_golem.png",
     "ice_hound.png",
