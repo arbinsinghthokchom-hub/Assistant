@@ -1,5 +1,5 @@
 {
-  "version": 161,
+  "version": 162,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -8,6 +8,7 @@
     "5star_claim.png",
     "age_filling.png",
     "air_bomb.png",
+    "return_home_after_attack.png",
     "air_defense.png",
     "air_sweeper.png",
     "apply.png",
