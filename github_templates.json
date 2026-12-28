@@ -1,5 +1,5 @@
 {
-  "version": 162,
+  "version": 163,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -11,6 +11,8 @@
     "return_home_after_attack.png",
     "air_defense.png",
     "air_sweeper.png",
+    "accept.png",
+    "invite.png",
     "apply.png",
     "apprentice_warden.png",
     "archer.png",
