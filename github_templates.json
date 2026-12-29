@@ -1,5 +1,5 @@
 {
-  "version": 164,
+  "version": 165,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -138,6 +138,8 @@
     "elixir_collector.png",
     "elixir_storage.png",
     "end_chinese.png",
+    "message_arrow.png",
+    "i_understand.png",
     "entry.png",
     "event_reward.png",
     "final_attack.png",
