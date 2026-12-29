@@ -1,5 +1,5 @@
 {
-  "version": 165,
+  "version": 166,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -7,6 +7,7 @@
     "500.png",
     "5star_claim.png",
     "age_filling.png",
+    "home_loot_cart_collect_2.png",
     "air_bomb.png",
     "return_home_after_attack.png",
     "air_defense.png",
