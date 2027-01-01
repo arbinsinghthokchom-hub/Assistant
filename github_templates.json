@@ -1,5 +1,5 @@
 {
-  "version": 169,
+  "version": 170,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -12,6 +12,8 @@
     "air_bomb.png",
     "air_defense.png",
     "filter.png",
+    "card_return_home.png",
+    "card_v2.png",
     "filtered.png",
     "chat_with_clan_mates.png",
     "air_sweeper.png",
