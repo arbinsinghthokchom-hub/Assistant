@@ -1,5 +1,5 @@
 {
-  "version": 168,
+  "version": 169,
   "templates": [
     "1x.png",
     "2nd_entry.png",
@@ -11,6 +11,8 @@
     "age_filling.png",
     "air_bomb.png",
     "air_defense.png",
+    "filter.png",
+    "filtered.png",
     "chat_with_clan_mates.png",
     "air_sweeper.png",
     "apply.png",
